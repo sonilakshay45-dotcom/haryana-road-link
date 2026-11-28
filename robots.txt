@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://haryanaroadlink.com/sitemap.xml
